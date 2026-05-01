@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>MV – Machine Vision Playground</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+      .container { max-width: 960px; margin: 20px auto; padding: 20px; }
+      header { padding: 10px 0; border-bottom: 1px solid #eee; margin-bottom: 20px; }
+      h1 { font-size: 1.6rem; margin: 0; }
+      #live { margin-top: 20px; }
+      img { max-width: 100%; height: auto; }
+      code { background: #f6f6f6; padding: 2px 6px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>mv_vision — OpenCV + Flask Demo</h1>
+      </header>
+      {% block content %}{% endblock %}
+    </div>
+  </body>
+  </html>

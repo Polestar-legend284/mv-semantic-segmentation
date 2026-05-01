@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+{% block content %}
+  <h2>Upload an image for semantic segmentation</h2>
+  <form id="upload-form" enctype="multipart/form-data" method="post">
+    <input type="file" name="image" accept="image/*" required>
+    <button type="submit">Segment</button>
+  </form>
+  <div id="result" style="margin-top: 20px;">
+    <h3>Overlay</h3>
+    <img id="overlay-img" alt="seg-overlay" />
+  </div>
+  <div id="live" style="margin-top: 40px;">
+    <h3>Live Webcam</h3>
+    <img src="/video_feed" alt="live-stream" />
+  </div>
+  <script src="/static/js/main.js"></script>
+{% endblock %}
